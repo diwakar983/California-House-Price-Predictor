@@ -1,48 +1,87 @@
-# 🏠 California House Price Predictor
+---
 
-## 📌 Project Overview
-A Machine Learning project that predicts California house prices 
-using Linear Regression model.
+# 📚 Internship Tasks
 
-## 🛠️ Technologies Used
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+## ✅ Task 1 - California House Price Prediction
 
-## 📊 Dataset
-California Housing Dataset (built into scikit-learn)
-- Total Rows: 20,640
-- Total Features: 8
+### Objective
+Build a Linear Regression model to predict California house prices.
 
-## 📈 Model Performance
-| Metric | Score |
-|--------|-------|
-| MAE    | 0.533 |
-| RMSE   | 0.746 |
-| R²     | 0.576 |
+### Concepts Covered
+- Data Preprocessing
+- Data Visualization
+- Linear Regression
+- Model Evaluation
+- Model Saving
 
-## 🚀 How to Run
-1. Clone the repository
-git clone https://github.com/raj262007/-house-price-predictor.git
+---
 
-2. Install dependencies
-pip install pandas numpy scikit-learn matplotlib seaborn jupyter
+## ✅ Task 2 - Model Comparison & Best Model Selection
 
-3. Open Jupyter Notebook
-jupyter notebook
+### Objective
+Compare multiple regression algorithms and select the best performing model.
 
-4. Open `task1_ml_linear_regression.ipynb`
+### Concepts Covered
+- Linear Regression
+- Decision Tree Regressor
+- Random Forest Regressor
+- Model Comparison
+- Best Model Selection
+- Performance Metrics
 
-## 📁 Project Structure
-house-price-predictor/
+---
+
+## ✅ Task 3 - Model Validation & Hyperparameter Tuning
+
+### Objective
+Improve model performance using Cross Validation and Hyperparameter Tuning.
+
+### Concepts Covered
+- Train-Test Split
+- Cross Validation
+- GridSearchCV
+- Hyperparameter Tuning
+- Overfitting Detection
+- Best Model Selection
+
+---
+
+## ✅ Task 4 - Binary Classification using Breast Cancer Dataset
+
+### Objective
+Build a Binary Classification model using Logistic Regression and compare it with Decision Tree.
+
+### Concepts Covered
+- Logistic Regression
+- Decision Tree Classifier
+- Feature Scaling
+- Confusion Matrix
+- Classification Report
+- Precision
+- Recall
+- F1-Score
+- ROC Curve
+- AUC Score
+- Model Comparison
+
+---
+
+## 📂 Project Structure
+
+```
+California-House-Price-Predictor/
+│
 ├── task1_ml_linear_regression.ipynb
+├── task2_ml_model_Comparison.ipynb
+├── task3_model_validation.ipynb
+├── task4_classification_model.ipynb
+│
+├── Task2_Report.pdf
+├── Task3_Report.pdf
+├── Task4_Classification_Report.pdf
+│
 ├── house_price_model.pkl
+├── task2_best_model.pkl
+│
 └── README.md
-
-## 🎯 Results
-- Predicted House Price (USD): $452,600
-- Predicted House Price (INR): ₹37,792,100
+```
