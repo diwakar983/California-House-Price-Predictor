@@ -1,6 +1,8 @@
----
+# 📚 AI & Machine Learning Internship Tasks
 
-# 📚 Internship Tasks
+This repository contains all the tasks completed during my AI & Machine Learning Internship. Each task focuses on different machine learning concepts, model development, optimization techniques, and performance evaluation using Python and Scikit-learn.
+
+---
 
 ## ✅ Task 1 - California House Price Prediction
 
@@ -66,22 +68,97 @@ Build a Binary Classification model using Logistic Regression and compare it wit
 
 ---
 
-## 📂 Project Structure
+## ✅ Task 5 - Ensemble Learning & Model Optimization
 
-```
-California-House-Price-Predictor/
+### Objective
+Develop and compare multiple ensemble learning models using the Breast Cancer dataset and improve performance through Hyperparameter Tuning.
+
+### Concepts Covered
+- Logistic Regression
+- Random Forest Classifier
+- Gradient Boosting Classifier
+- Ensemble Learning
+- Hyperparameter Tuning (GridSearchCV)
+- Cross Validation
+- Feature Importance
+- Model Comparison
+- Best Model Selection
+- Confusion Matrix
+- Classification Report
+
+---
+
+# 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
+
+---
+
+# 📂 Project Structure
+
+```text
+AI-ML-Internship-Tasks/
 │
 ├── task1_ml_linear_regression.ipynb
-├── task2_ml_model_Comparison.ipynb
+├── task2_ml_model_comparison.ipynb
 ├── task3_model_validation.ipynb
 ├── task4_classification_model.ipynb
+├── task5_ensemble_learning.ipynb
 │
 ├── Task2_Report.pdf
 ├── Task3_Report.pdf
 ├── Task4_Classification_Report.pdf
+├── Task5_Ensemble_Learning_Report.pdf
 │
 ├── house_price_model.pkl
 ├── task2_best_model.pkl
 │
 └── README.md
 ```
+
+---
+
+# 📊 Key Machine Learning Concepts Covered
+
+- Data Preprocessing
+- Feature Engineering
+- Feature Scaling
+- Train-Test Split
+- Linear Regression
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- Gradient Boosting
+- Ensemble Learning
+- Cross Validation
+- Hyperparameter Tuning
+- GridSearchCV
+- Model Evaluation
+- Classification Metrics
+- ROC Curve & AUC
+- Feature Importance
+- Model Comparison
+- Best Model Selection
+
+---
+
+# 🎯 Internship Outcome
+
+Through these tasks, I gained practical experience in building machine learning models, evaluating their performance, comparing different algorithms, optimizing models using GridSearchCV, and implementing complete end-to-end machine learning workflows using Scikit-learn.
+
+---
+
+## 👨‍💻 Author
+
+**Diwakar Kumar**
+
+AI & Machine Learning Enthusiast
+
+GitHub: https://github.com/<your-github-username>
+
+LinkedIn: https://www.linkedin.com/in/<your-linkedin-username>/
