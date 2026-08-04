@@ -88,6 +88,30 @@ Develop and compare multiple ensemble learning models using the Breast Cancer da
 
 ---
 
+✅ Task 6 - Breast Cancer Classification using Artificial Neural Network (ANN)
+
+### Objective
+Build a Deep Learning model using an Artificial Neural Network (ANN) to classify Breast Cancer tumors as Benign or Malignant and compare its performance with previous machine learning models.
+
+### Concepts Covered
+- Artificial Neural Network (ANN)
+- TensorFlow / Keras
+- Sequential Model
+- Dense Layers
+- ReLU Activation Function
+- Sigmoid Activation Function
+- Binary Classification
+- Feature Scaling
+- Model Training
+- Model Evaluation
+- Accuracy
+- Confusion Matrix
+- Classification Report
+- Training & Validation Accuracy
+- Loss Curve
+
+---
+
 # 🛠️ Technologies Used
 
 - Python
@@ -109,11 +133,13 @@ AI-ML-Internship-Tasks/
 ├── task3_model_validation.ipynb
 ├── task4_classification_model.ipynb
 ├── task5_ensemble_learning.ipynb
+├── task6_ann_breast_cancer.ipynb
 │
 ├── Task2_Report.pdf
 ├── Task3_Report.pdf
 ├── Task4_Classification_Report.pdf
 ├── Task5_Ensemble_Learning_Report.pdf
+├── Task6_ANN_Report.pdf
 │
 ├── house_price_model.pkl
 ├── task2_best_model.pkl
@@ -144,7 +170,15 @@ AI-ML-Internship-Tasks/
 - Feature Importance
 - Model Comparison
 - Best Model Selection
-
+- Artificial Neural Network (ANN)
+- Deep Learning
+- TensorFlow
+- Keras
+- Sequential Model
+- Dense Layers
+- ReLU Activation
+- Sigmoid Activation
+- Training & Validation Curves
 ---
 
 # 🎯 Internship Outcome
